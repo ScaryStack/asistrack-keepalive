@@ -14,3 +14,10 @@ jobs:
           curl -I https://asistrack-apis.onrender.com/api/v1/person/1
           curl -I https://asistrack-apis.onrender.com/api/v1/person/2
           curl -I https://asistrack-apis.onrender.com/api/v1/person/3
+          curl -I https://asistrack-apis.onrender.com/api/v1/request
+          curl -I https://asistrack-apis.onrender.com/api/v1/attendance
+          curl -I https://asistrack-apis.onrender.com/api/v1/incident
+          curl -I https://asistrack-apis.onrender.com/api/v1/user
+          curl -I https://asistrack-apis.onrender.com/api/v1/user/1
+          curl -I https://asistrack-apis.onrender.com/api/v1/user/2
+          curl -I https://asistrack-apis.onrender.com/api/v1/user/3
